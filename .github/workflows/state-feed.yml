@@ -1,10 +1,9 @@
 name: State returns feed
 
-# Reads unofficial returns from electionreturns.pa.gov every 30 minutes
+# Reads unofficial returns from electionreturns.pa.gov (manual runs only;
+# the 30-minute schedule was turned off on Dec. 7, 2026)
 # and saves them to data/state.json for the PA Election Desk site.
 on:
-  schedule:
-    - cron: '7,37 * * * *'
   workflow_dispatch:
     inputs:
       save_raw:
